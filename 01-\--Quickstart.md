@@ -1,13 +1,11 @@
 To get started, you can do as follow.
 
 ```bash
-$ brew install iterm2 tmux neovim oh-my-zsh prettier ripgrep
+$ brew install iterm2 tmux neovim oh-my-zsh prettier ripgrep stow
 
 $ git clone https://github.com/Xavier-IV/dev.zafranudin.dotfiles.git ~/.dotfiles
 
-$ cp -a ~/.dotfiles/tmux ~/.config
-$ cp -a ~/.dotfiles/nvim ~/.config
-
+$ (cd ~/.dotfiles && stow .)
 ```
 
 This will install all the required dependencies.
@@ -21,13 +19,4 @@ $ tmux
 # Hit 
 #  [Ctrl + B] I 
 # to install tmux plugins
-```
-
-# Nvim
-
-```bash
-$ nvim
-# Then, hit 
-#   :PackerInstall 
-# to install nvim plugins
 ```
